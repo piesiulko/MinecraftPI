@@ -1,0 +1,26 @@
+Minecraft Pi Edition v0.1.26.4.1 alpha
+
+Nowości:
+- Nowe pastelowe kolory wełny, a każda wełna ma teraz swoje półbloki i schodki
+- Nowe barwniki we wszystkich kolorach wełny
+- Kolorowe szkło i kolorowe cienkie szyby
+- Kolorowe łóżka
+- Farbowanie wody w kotle barwnikiem i farbowanie nią skórzanej zbroi (czysta woda zmywa kolor)
+- Kołczan – można do niego włożyć do 64 strzał, nosi się go na plecach
+- Melonowy bałwan – melon wycina się nożycami i kładzie na 2 bloki śniegu, strzela nasionami melona
+- Bałwany można obciąć nożycami, wtedy zostaje sama śniegowa głowa
+- Z wycinanej dyni i melona wypadają nasiona
+- Kolorowe jajka przywołujące
+- Kategorie w craftingu
+- Swobodne przenoszenie przedmiotów w ekwipunku (prawy klik bierze połowę stosu)
+- 9 slotów na pasku na dole
+- Zwykły ekwipunek w trybie kreatywnym
+- Nowa świąteczna panorama w menu
+
+Co naprawiono:
+- Łączenie się cienkich szyb
+- Migotanie i paseczki na cienkim szkle
+- Zbyt ciemne szkło
+- Śnieg i deszcz nie podążają już za graczem
+- Dźwięk jesiennych lian
+- Na czacie wyświetla się teraz nick gracza

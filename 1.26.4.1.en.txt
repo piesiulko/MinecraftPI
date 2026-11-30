@@ -1,0 +1,26 @@
+Minecraft Pi Edition v0.1.26.4.1 alpha
+
+What's new:
+- New pastel wool colors, and every wool now has its own slabs and stairs
+- New dyes for all wool colors
+- Stained glass and stained glass panes
+- Colored beds
+- Dye the water in a cauldron and use it to dye leather armor (plain water washes the color off)
+- Quiver – holds up to 64 arrows and is worn on your back
+- Melon Golem – carve a melon with shears and place it on 2 snow blocks; it shoots melon seeds
+- Golems can be sheared, leaving just their snow head
+- Carving a pumpkin or melon drops its seeds
+- Colored spawn eggs
+- Crafting categories
+- Free item moving in the inventory (right-click takes half a stack)
+- 9 hotbar slots
+- Survival inventory view in Creative mode
+- New Christmas menu panorama
+
+Fixes:
+- Glass pane connections
+- Flickering and stripes on glass panes
+- Glass being too dark
+- Snow and rain no longer follow the player
+- Autumn vines sound
+- Chat now shows the player's nickname
